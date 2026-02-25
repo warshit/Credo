@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Exclude all markdown files
+*.md
+*.MD
+
+# Exclude README files
+README*
+readme*
+
+# Exclude documentation and text files
+*.txt
+
+# Exclude Firebase rules (should be deployed via Firebase CLI)
+*.rules
+
+# Exclude template files (keep only actual config)
+*.template
+
+# Keep important JSON files
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
